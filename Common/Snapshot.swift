@@ -11,6 +11,7 @@ struct DeyeSnapshot: Codable {
     var writtenAt: Date
     var registers: [UInt16: UInt16]? = nil   // raw values, for user-picked parameters
     var phases: Int? = nil
+    var source: String? = nil                 // "local" or "cloud" (Deye Cloud, minutes old)
 }
 
 enum SnapshotFile {

@@ -49,7 +49,26 @@ struct LiveProvider: TimelineProvider {
                 liveError = "Not reachable — on home Wi-Fi?"
             }
         } else {
-            liveError = "Not set up"
+            liveError = DeyeCloud.isConfigured ? nil : "Not set up"
+        }
+
+        // Away from home: Deye Cloud (minutes old, but works anywhere).
+        if DeyeCloud.isConfigured {
+            switch DeyeCloud.fetchBlocking() {
+            case .success(let r):
+                var s = r.summary
+                s.ageSeconds = Int(Date().timeIntervalSince(r.collectedAt))
+                let old = SnapshotFile.read()
+                // Don't replace a newer local reading the app saved.
+                if old?.readAt.map({ $0 < r.collectedAt }) ?? true {
+                    SnapshotFile.write(DeyeSnapshot(summary: r.summary, readAt: r.collectedAt, error: nil,
+                                                    pollInterval: old?.pollInterval ?? 30, writtenAt: .now,
+                                                    registers: r.raw, phases: r.phases, source: "cloud"))
+                    return DeyeEntry(date: .now, summary: s, error: nil, registers: r.raw, phases: r.phases)
+                }
+            case .failure:
+                liveError = "No connection to inverter or Deye Cloud"
+            }
         }
 
         // Fall back to the last reading the app (or this widget) saved.

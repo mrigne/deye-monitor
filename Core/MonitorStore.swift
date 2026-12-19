@@ -12,6 +12,12 @@ final class MonitorStore: ObservableObject {
     @Published private(set) var lastRead: Date?
     @Published private(set) var isReading = false
     @Published private(set) var phases: Int?
+    /// Where the current values came from.
+    @Published private(set) var source: DataSource = .local
+    /// Deye Cloud plant the app is linked to (nil = cloud not set up).
+    @Published private(set) var cloud: DeyeCloud.Config? = DeyeCloud.config
+
+    enum DataSource: String { case local, cloud }
 
     private static let d = SharedSettings.defaults
 
@@ -37,6 +43,7 @@ final class MonitorStore: ObservableObject {
     private let queue = DispatchQueue(label: "ua.com.mrigne.deyemonitor.inverter")   // one read at a time
     private var lastWidgetReload: Date = .distantPast
     private var lastWidgetState: String = ""
+    private var lastCloudFetch: Date = .distantPast
 
     init() {
         // Defaults may also come from /Library/Preferences/ua.com.mrigne.deyemonitor.plist
@@ -66,7 +73,26 @@ final class MonitorStore: ObservableObject {
         #endif
     }
 
-    var isConfigured: Bool { demoMode || !inverterIP.trimmingCharacters(in: .whitespaces).isEmpty && UInt32(loggerSerial) != nil }
+    var isLocalConfigured: Bool { !inverterIP.trimmingCharacters(in: .whitespaces).isEmpty && UInt32(loggerSerial) != nil }
+
+    var isConfigured: Bool { demoMode || isLocalConfigured || cloud != nil }
+
+    /// After the Deye Cloud setup succeeded: show its first reading right away.
+    func cloudConnected(_ config: DeyeCloud.Config, _ reading: DeyeCloud.Reading) {
+        if demoMode { demoMode = false }
+        cloud = config
+        if summary == nil || source == .cloud || !isLocalConfigured { apply(reading) }
+        lastCloudFetch = Date()
+        writeSnapshot()
+        reloadWidget(force: true)
+    }
+
+    func disconnectCloud() {
+        DeyeCloud.disconnect()
+        cloud = nil
+        if source == .cloud { summary = nil; registers = [:]; lastRead = nil; source = .local }
+        restart()
+    }
 
     /// Call after editing IP / serial.
     func applyConnectionSettings(ip: String, serial: String) {
@@ -121,6 +147,49 @@ final class MonitorStore: ObservableObject {
         isReading = true
         defer { isReading = false }
 
+        // Local first (live data); Deye Cloud when the inverter isn't reachable.
+        var localError: String?
+        if isLocalConfigured {
+            switch await readLocal() {
+            case .success: finishRead(); return
+            case .failure(let e): localError = e.localizedDescription
+            }
+        }
+        if cloud != nil {
+            if source == .cloud, summary != nil, Date().timeIntervalSince(lastCloudFetch) < DeyeCloud.minFetchInterval {
+                lastError = nil   // keep the cloud data we have; it can't be newer yet
+                finishRead(); return
+            }
+            do {
+                let r = try await DeyeCloud.fetch()
+                lastCloudFetch = Date()
+                apply(r)
+                lastError = nil
+            } catch {
+                lastError = localError.map { "\($0); \(error.localizedDescription)" } ?? error.localizedDescription
+            }
+        } else {
+            lastError = localError
+        }
+        finishRead()
+    }
+
+    private func apply(_ r: DeyeCloud.Reading) {
+        var s = r.summary
+        s.pollInterval = pollSeconds
+        summary = s
+        registers = r.raw
+        phases = r.phases
+        lastRead = r.collectedAt      // real age of the cloud data, not when we asked
+        source = .cloud
+    }
+
+    private func finishRead() {
+        writeSnapshot()
+        reloadWidget(force: false)
+    }
+
+    private func readLocal() async -> Result<Void, Error> {
         let ip = inverterIP
         let serial = UInt32(loggerSerial)!
         let forced = phaseMode == 1 || phaseMode == 3 ? phaseMode : nil
@@ -148,15 +217,15 @@ final class MonitorStore: ObservableObject {
             registers = reading.raw
             lastRead = Date()
             lastError = nil
+            source = .local
             if phases != reading.phases {
                 phases = reading.phases
                 Self.d.set(reading.phases, forKey: phaseCacheKey(ip: ip, serial: serial))
             }
+            return .success(())
         case .failure(let error):
-            lastError = error.localizedDescription
+            return .failure(error)
         }
-        writeSnapshot()
-        reloadWidget(force: false)
     }
 
     private func phaseCacheKey(ip: String, serial: UInt32) -> String { SharedSettings.phaseCacheKey(ip: ip, serial: serial) }
@@ -176,7 +245,8 @@ final class MonitorStore: ObservableObject {
     private func writeSnapshot() {
         SnapshotFile.write(DeyeSnapshot(summary: summary, readAt: lastRead, error: lastError,
                                         pollInterval: pollSeconds, writtenAt: Date(),
-                                        registers: registers.isEmpty ? nil : registers, phases: phases))
+                                        registers: registers.isEmpty ? nil : registers, phases: phases,
+                                        source: source.rawValue))
     }
 
     /// Widget reloads are budgeted by macOS, so only ask when something the
@@ -198,6 +268,7 @@ final class MonitorStore: ObservableObject {
 
     var isStale: Bool {
         guard let t = lastRead else { return false }
+        if source == .cloud { return Date().timeIntervalSince(t) > DeyeCloud.staleAfter }
         return Date().timeIntervalSince(t) > Double(pollSeconds * 3 + 30)
     }
 

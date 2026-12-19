@@ -4,14 +4,16 @@ struct ContentView: View {
     @EnvironmentObject var store: MonitorStore
     @State private var showSettings = false
     @State private var showParams = false
+    @State private var showCloud = false
 
     var body: some View {
         NavigationStack {
             List {
                 if !store.isConfigured {
                     Section {
-                        Text("Enter your inverter's IP address and the data logger serial number to start.")
+                        Text("Enter your inverter's IP address and the data logger serial number to start, or connect Deye Cloud to see it from anywhere.")
                         Button("Set up connection") { showSettings = true }
+                        Button("Connect via Deye Cloud") { showCloud = true }
                         Button("Try demo (no inverter needed)") { store.demoMode = true }
                     }
                 }
@@ -48,6 +50,12 @@ struct ContentView: View {
             }
             .sheet(isPresented: $showSettings) { SettingsView().environmentObject(store) }
             .sheet(isPresented: $showParams) { ParametersView().environmentObject(store) }
+            .sheet(isPresented: $showCloud) {
+                NavigationStack {
+                    CloudSettingsScreen().environmentObject(store)
+                        .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { showCloud = false } } }
+                }
+            }
         }
     }
 
@@ -68,6 +76,9 @@ struct ContentView: View {
                 .foregroundStyle(online ? .green : .red)
                 Spacer()
                 VStack(alignment: .trailing, spacing: 2) {
+                    if store.source == .cloud {
+                        Label("Deye Cloud", systemImage: "icloud").font(.caption2).foregroundStyle(.secondary)
+                    }
                     if let t = store.lastRead {
                         TimelineView(.periodic(from: .now, by: 5)) { _ in
                             Text(Fmt.age(Int(Date().timeIntervalSince(t)))).font(.caption).foregroundStyle(.secondary)
@@ -146,8 +157,17 @@ struct SettingsView: View {
                         .textInputAutocapitalization(.never).autocorrectionDisabled()
                     TextField("Logger serial number", text: $serial)
                         .keyboardType(.numberPad)
-                } header: { Text("Connection") } footer: {
+                } header: { Text("Connection at home") } footer: {
                     Text("The phone must be on the same Wi-Fi as the inverter's data logger. Allow Local Network access when iOS asks.")
+                }
+                Section {
+                    NavigationLink {
+                        CloudSettingsScreen().environmentObject(store)
+                    } label: {
+                        LabeledContent("Deye Cloud", value: store.cloud == nil ? "Off" : "On")
+                    }
+                } header: { Text("Away from home") } footer: {
+                    Text("Used automatically when the inverter isn't reachable on your Wi-Fi. Cloud data can be more than 5 minutes old.")
                 }
                 Section {
                     Toggle("Demo mode (sample data)", isOn: $store.demoMode)
@@ -184,6 +204,20 @@ struct SettingsView: View {
             }
             .onAppear { ip = store.inverterIP; serial = store.loggerSerial }
         }
+    }
+}
+
+// MARK: - Deye Cloud
+
+struct CloudSettingsScreen: View {
+    @EnvironmentObject var store: MonitorStore
+
+    var body: some View {
+        CloudSetupView(connected: store.cloud,
+                       onConnected: { store.cloudConnected($0, $1) },
+                       onDisconnect: { store.disconnectCloud() })
+            .navigationTitle("Deye Cloud")
+            .navigationBarTitleDisplayMode(.inline)
     }
 }
 

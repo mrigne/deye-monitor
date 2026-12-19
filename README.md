@@ -15,7 +15,21 @@ TCP 8899) — no server, Docker or cloud needed.
 - Widget (small / medium) for the desktop or Notification Center
 - Single-phase (Sunsynk-style map) and three-phase inverters, auto-detected
 
-## Install
+## Away from home: Deye Cloud (optional)
+
+At home the app reads the inverter directly. To see it from anywhere, open
+Settings → **Deye Cloud** (iPhone) or ⚙︎ → *Away from home: Deye Cloud* → **Set up…** (Mac):
+
+1. Make sure your logger is in the **Deye Cloud** app.
+2. On [developer.deyecloud.com](https://developer.deyecloud.com/app) sign in with
+   the same account → **App → Create App**, copy the **App ID** and **App Secret**.
+3. Paste them with your Deye Cloud login and password → **Connect**. The region,
+   plant and inverter are found automatically.
+
+When the inverter isn't reachable locally the app (and the iPhone widget) switch
+to Deye Cloud by themselves. **Cloud data is delayed**: the logger uploads every
+~3–5 minutes, so values can be more than 5 minutes old (the age is always shown).
+
 
 Download `DeyeMonitor-<version>.pkg` from Releases and open it. It installs to
 `/Applications` for **all users** and starts automatically at login (and

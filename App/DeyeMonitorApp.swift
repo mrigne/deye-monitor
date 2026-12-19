@@ -20,5 +20,14 @@ struct DeyeMonitorApp: App {
                 .environmentObject(store)
         }
         .defaultSize(width: 560, height: 620)
+
+        Window("Deye Cloud", id: "cloud") {
+            CloudSetupView(connected: store.cloud,
+                           onConnected: { store.cloudConnected($0, $1) },
+                           onDisconnect: { store.disconnectCloud() })
+                .formStyle(.grouped)
+                .frame(minWidth: 460, minHeight: 520)
+        }
+        .windowResizability(.contentSize)
     }
 }

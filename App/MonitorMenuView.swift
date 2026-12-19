@@ -123,8 +123,13 @@ struct MonitorMenuView: View {
                         if store.isStale {
                             Image(systemName: "exclamationmark.triangle.fill").foregroundStyle(.orange)
                         }
-                        Text("Read \(Fmt.age(store.currentSummary?.ageSeconds)) · every \(store.pollSeconds)s"
-                             + (store.phases.map { " · \($0)-phase" } ?? ""))
+                        if store.source == .cloud {
+                            Image(systemName: "icloud")
+                            Text("Deye Cloud · data \(Fmt.age(store.currentSummary?.ageSeconds))")
+                        } else {
+                            Text("Read \(Fmt.age(store.currentSummary?.ageSeconds)) · every \(store.pollSeconds)s"
+                                 + (store.phases.map { " · \($0)-phase" } ?? ""))
+                        }
                     }
                 }
                 .font(.caption)
@@ -169,6 +174,16 @@ struct MonitorMenuView: View {
                     store.applyConnectionSettings(ip: ipDraft, serial: serialDraft)
                 }
                 .keyboardShortcut(.defaultAction)
+            }
+            HStack {
+                Image(systemName: "icloud").foregroundStyle(.secondary)
+                Text(store.cloud == nil ? "Away from home: Deye Cloud" : "Deye Cloud: on")
+                    .font(.caption).foregroundStyle(.secondary)
+                Spacer()
+                Button(store.cloud == nil ? "Set up…" : "Manage…") {
+                    NSApp.activate(ignoringOtherApps: true)
+                    openWindow(id: "cloud")
+                }
             }
             Picker("Inverter type", selection: $store.phaseMode) {
                 Text("Auto-detect").tag(0)
