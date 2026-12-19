@@ -21,4 +21,10 @@ Only if you turn it on in Settings → Deye Cloud:
   Keychain on your device. "Disconnect Deye Cloud" deletes them.
 - Deye's own privacy policy applies to the data Deye Cloud holds.
 
+## Solar Glance Pro (subscription)
+
+Purchases and subscriptions are handled entirely by Apple through the App Store.
+The app only asks the App Store on your device whether a subscription is active;
+it receives no payment details, and nothing about your purchase is sent to us.
+
 Questions: open an issue at https://github.com/mrigne/deye-monitor/issues
