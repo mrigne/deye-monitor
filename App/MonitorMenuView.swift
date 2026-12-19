@@ -6,6 +6,7 @@ import ServiceManagement
 
 struct MonitorMenuView: View {
     @EnvironmentObject var store: MonitorStore
+    @EnvironmentObject var pro: ProStore
     @Environment(\.openWindow) private var openWindow
     @State private var showSettings = false
     @State private var ipDraft = ""
@@ -179,8 +180,12 @@ struct MonitorMenuView: View {
                 Image(systemName: "icloud").foregroundStyle(.secondary)
                 Text(store.cloud == nil ? "Away from home: Deye Cloud" : "Deye Cloud: on")
                     .font(.caption).foregroundStyle(.secondary)
+                if !pro.isPro {
+                    Text("PRO").font(.caption2.bold()).padding(.horizontal, 4)
+                        .background(Capsule().fill(.yellow.opacity(0.35)))
+                }
                 Spacer()
-                Button(store.cloud == nil ? "Set up…" : "Manage…") {
+                Button(!pro.isPro ? "Get Pro…" : store.cloud == nil ? "Set up…" : "Manage…") {
                     NSApp.activate(ignoringOtherApps: true)
                     openWindow(id: "cloud")
                 }

@@ -3,6 +3,7 @@ import SwiftUI
 @main
 struct DeyeMonitorApp: App {
     @StateObject private var store = MonitorStore()
+    @StateObject private var pro = ProStore()
 
     init() { ScreenshotMode.runIfRequested() }
 
@@ -10,6 +11,8 @@ struct DeyeMonitorApp: App {
         MenuBarExtra {
             MonitorMenuView()
                 .environmentObject(store)
+                .environmentObject(pro)
+                .onChange(of: pro.isPro) { _, _ in store.restart() }
         } label: {
             Image(nsImage: store.menuBarImage)
         }
@@ -22,9 +25,9 @@ struct DeyeMonitorApp: App {
         .defaultSize(width: 560, height: 620)
 
         Window("Deye Cloud", id: "cloud") {
-            CloudSetupView(connected: store.cloud,
-                           onConnected: { store.cloudConnected($0, $1) },
-                           onDisconnect: { store.disconnectCloud() })
+            ProCloudGate()
+                .environmentObject(store)
+                .environmentObject(pro)
                 .formStyle(.grouped)
                 .frame(minWidth: 460, minHeight: 520)
         }

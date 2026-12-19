@@ -24,7 +24,7 @@ enum ScreenshotMode {
         await store.refreshNow()
         let s = store.currentSummary ?? .preview
 
-        await snap(MonitorMenuView().environmentObject(store).padding(.bottom, 2), "mac-panel", dir)
+        await snap(MonitorMenuView().environmentObject(store).environmentObject(ProStore()).padding(.bottom, 2), "mac-panel", dir)
         await snap(ParametersView().environmentObject(store).frame(width: 560, height: 620), "mac-parameters", dir)
         await snap(widget(SmallView(s: s, date: .now), width: 170), "mac-widget-small", dir)
         await snap(widget(MediumView(s: s, date: .now), width: 364), "mac-widget-medium", dir)

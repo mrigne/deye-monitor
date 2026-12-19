@@ -2,6 +2,7 @@ import SwiftUI
 
 struct ContentView: View {
     @EnvironmentObject var store: MonitorStore
+    @EnvironmentObject var pro: ProStore
     @State private var showSettings = false
     @State private var showParams = false
     @State private var showCloud = false
@@ -48,11 +49,11 @@ struct ContentView: View {
                     Button { showSettings = true } label: { Image(systemName: "gearshape") }
                 }
             }
-            .sheet(isPresented: $showSettings) { SettingsView().environmentObject(store) }
+            .sheet(isPresented: $showSettings) { SettingsView().environmentObject(store).environmentObject(pro) }
             .sheet(isPresented: $showParams) { ParametersView().environmentObject(store) }
             .sheet(isPresented: $showCloud) {
                 NavigationStack {
-                    CloudSettingsScreen().environmentObject(store)
+                    CloudSettingsScreen().environmentObject(store).environmentObject(pro)
                         .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Done") { showCloud = false } } }
                 }
             }
@@ -144,7 +145,9 @@ struct ContentView: View {
 
 struct SettingsView: View {
     @EnvironmentObject var store: MonitorStore
+    @EnvironmentObject var pro: ProStore
     @Environment(\.dismiss) private var dismiss
+    @State private var manageSubscription = false
     @State private var ip = ""
     @State private var serial = ""
 
@@ -162,13 +165,22 @@ struct SettingsView: View {
                 }
                 Section {
                     NavigationLink {
-                        CloudSettingsScreen().environmentObject(store)
+                        CloudSettingsScreen().environmentObject(store).environmentObject(pro)
                     } label: {
-                        LabeledContent("Deye Cloud", value: store.cloud == nil ? "Off" : "On")
+                        LabeledContent("Deye Cloud", value: !pro.isPro ? "Pro" : store.cloud == nil ? "Off" : "On")
                     }
                 } header: { Text("Away from home") } footer: {
                     Text("Used automatically when the inverter isn't reachable on your Wi-Fi. Cloud data can be more than 5 minutes old.")
                 }
+                Section {
+                    if pro.isPro {
+                        LabeledContent("\(AppInfo.name) Pro", value: pro.activeUntil.map {
+                            "Renews or ends \($0.formatted(date: .abbreviated, time: .omitted))" } ?? "Active")
+                        Button("Manage subscription") { manageSubscription = true }
+                    } else {
+                        NavigationLink("Get \(AppInfo.name) Pro") { PaywallView() }
+                    }
+                } header: { Text("Pro") }
                 Section {
                     Toggle("Demo mode (sample data)", isOn: $store.demoMode)
                 }
@@ -203,6 +215,7 @@ struct SettingsView: View {
                 }
             }
             .onAppear { ip = store.inverterIP; serial = store.loggerSerial }
+            .manageSubscriptionsSheet(isPresented: $manageSubscription)
         }
     }
 }
@@ -213,9 +226,7 @@ struct CloudSettingsScreen: View {
     @EnvironmentObject var store: MonitorStore
 
     var body: some View {
-        CloudSetupView(connected: store.cloud,
-                       onConnected: { store.cloudConnected($0, $1) },
-                       onDisconnect: { store.disconnectCloud() })
+        ProCloudGate()
             .navigationTitle("Deye Cloud")
             .navigationBarTitleDisplayMode(.inline)
     }

@@ -12,6 +12,7 @@
 		045527406735F7DD75B050BF /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A506BB510B3680303EC946 /* WidgetViews.swift */; };
 		0525C84D01595ACBA13C2C62 /* DeyeMonitorIOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6BD6FAA047A28CD8382D79 /* DeyeMonitorIOSApp.swift */; };
 		0625CF53DD24E6FD20F434D7 /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5E68122C7854E3717D0BF3 /* Snapshot.swift */; };
+		11490DD35769290F4C5D458A /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9CF200B257A5BF270BC1E7 /* ProStore.swift */; };
 		1158849FC418045517256E2F /* SolarmanClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7669259A4B3787B6C91E1ED5 /* SolarmanClient.swift */; };
 		1991B9B292908727A5411541 /* MonitorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B38E4251C8E1876CFB9D0E /* MonitorWidget.swift */; };
 		1C154BE7BD751784825D1B0A /* MonitorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB80027D8A23872C5A6E0CE /* MonitorStore.swift */; };
@@ -30,19 +31,24 @@
 		3CD122FA999E2725DD31B24F /* CloudSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6090DE5C85D59B3113B67E52 /* CloudSetupView.swift */; };
 		402BCF29C3C34757A171BFFB /* CloudSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6090DE5C85D59B3113B67E52 /* CloudSetupView.swift */; };
 		456D189A1A93EEC87A5B279B /* ScreenshotMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1660E60E6042959307ABA59E /* ScreenshotMode.swift */; };
+		459223621CBD5F44B65407E0 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
 		4898311D76AC0C41B7FBD930 /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5E68122C7854E3717D0BF3 /* Snapshot.swift */; };
 		5AE0403D1BFBEA4A37FED4BD /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5E68122C7854E3717D0BF3 /* Snapshot.swift */; };
 		5CEC8BF47223997CD6B3AA7A /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
 		5D4820B2CFB706D94AF77AC4 /* SolarmanClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7669259A4B3787B6C91E1ED5 /* SolarmanClient.swift */; };
 		5DAB932E1099AE3794004D32 /* ParamCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EEF45366E451575596AA5B6 /* ParamCatalog.swift */; };
+		636052A8BF8C38FA21DC632A /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9CF200B257A5BF270BC1E7 /* ProStore.swift */; };
 		648C23637A1C06B35F757F5B /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323EF4BE3A519ACCFB993A6A /* MenuBarLabel.swift */; };
 		654ECE4452B8B84F8E0E1D64 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A506BB510B3680303EC946 /* WidgetViews.swift */; };
 		655FD21237D90FC1F8CD53F0 /* ScreenshotMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1660E60E6042959307ABA59E /* ScreenshotMode.swift */; };
+		66484D287B2D43B2FC119CE7 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
 		6B03DAA3BED4E42279768E1E /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
 		74DBFF3AF515234887EC505C /* MonitorStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFB80027D8A23872C5A6E0CE /* MonitorStore.swift */; };
 		768C071F963271C0E2488E3B /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619CC3A4B689A85A6C746C15 /* DemoData.swift */; };
 		79114137F1628E303EC6A115 /* DeyeReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575232D89521CAD8E14211A9 /* DeyeReader.swift */; };
+		7967F3E7031C54AE4F7BDC48 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF49E0C9592D72818352388 /* PaywallView.swift */; };
 		7B36B2FB2D4776C0A941A144 /* DeyeSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22403D9313E4686B9E8B355E /* DeyeSummary.swift */; };
+		7C29C57C0086928AC736B9AF /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9CF200B257A5BF270BC1E7 /* ProStore.swift */; };
 		7D157889858CA28B84433D55 /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A506BB510B3680303EC946 /* WidgetViews.swift */; };
 		829F2CDEC0452C4715FDF4DA /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
 		841CB06055FC2C1AA256ECBA /* MonitorMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B54CD8787E25E99B71D91D0 /* MonitorMenuView.swift */; };
@@ -56,10 +62,12 @@
 		A2FDBD3B926DE462CC12D55A /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5E68122C7854E3717D0BF3 /* Snapshot.swift */; };
 		A521CBB5DE02B08357D9A48C /* MonitorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B38E4251C8E1876CFB9D0E /* MonitorWidget.swift */; };
 		A62633CC4324BF0A4077833B /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
+		AA1A9AFFB49276F9A6E26D17 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
 		AAAEDFB97D3E2BCADFB27B45 /* ParametersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FABDEA3B33439DC769485046 /* ParametersView.swift */; };
 		AE03E3056FD7AD9AD4BA80CA /* DeyeCloud.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47EF5DC10801BF3ABC8243CE /* DeyeCloud.swift */; };
 		AE5F9BC4655546B85CC90355 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DDC9FEC01E3055AA8B226B11 /* Assets.xcassets */; };
 		B91DBFDF764AC63454907BF7 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
+		B98ACB9EEF1C50B075E0D6AE /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
 		B98C50B2A770E0AFBC6B945D /* DeyeSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22403D9313E4686B9E8B355E /* DeyeSummary.swift */; };
 		B9BD4280B9BCC1E05C65B28D /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 619CC3A4B689A85A6C746C15 /* DemoData.swift */; };
 		BAC79BB8A9806B2691254640 /* DeyeMonitorWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7DE3EAD042AF5A702BEFCF65 /* DeyeMonitorWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -67,12 +75,15 @@
 		BD21D9D0E26A86B9D1D13891 /* DeyeReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 575232D89521CAD8E14211A9 /* DeyeReader.swift */; };
 		C0E6F7B50291AD5D93EB173D /* MonitorMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B54CD8787E25E99B71D91D0 /* MonitorMenuView.swift */; };
 		C2B0CE71A658B67838973036 /* DeyeMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 119A6A445EC36ADD6B600018 /* DeyeMonitorApp.swift */; };
+		C30A18918FCD48B36426501C /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
+		C4A5F2C0454F64F839B1BD77 /* ProAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5976D3B1D07F849C7755B9A7 /* ProAccess.swift */; };
 		C674393F4FC6718EBE203F8C /* DeyeCloud.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47EF5DC10801BF3ABC8243CE /* DeyeCloud.swift */; };
 		CAD557EE67A70F3A7C68815D /* CloudSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6090DE5C85D59B3113B67E52 /* CloudSetupView.swift */; };
 		CE642D6B05D8BA31876D7C2B /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010CB140A28F71583D2F5C6E /* AppInfo.swift */; };
 		D0A070AFD107EA4E3825C709 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3278F7A27B9F1FD355028B09 /* Assets.xcassets */; };
 		D1D03F03BAB1C7FF2E7E6749 /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323EF4BE3A519ACCFB993A6A /* MenuBarLabel.swift */; };
 		D2DE1BDDCE0B8459A5BD668E /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A506BB510B3680303EC946 /* WidgetViews.swift */; };
+		DB8ECEECD46A571019F1D2CC /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF49E0C9592D72818352388 /* PaywallView.swift */; };
 		DD4107633C0C7647A857188D /* WidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20A506BB510B3680303EC946 /* WidgetViews.swift */; };
 		DE7D82D077E62390CAE7C3D4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38341145A91DF8DFD949717C /* ContentView.swift */; };
 		DF70F6F7CAF5067E2C9A6D3D /* Snapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D5E68122C7854E3717D0BF3 /* Snapshot.swift */; };
@@ -82,6 +93,7 @@
 		EA27E16182CAB668F84F7DA8 /* CloudSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6090DE5C85D59B3113B67E52 /* CloudSetupView.swift */; };
 		F10AE84A117D417759BB04B5 /* MenuBarLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323EF4BE3A519ACCFB993A6A /* MenuBarLabel.swift */; };
 		F1A29B1D99A679A2C4F66C81 /* DeyeMonitoriOSWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 47A67A5DDE05652B89155E35 /* DeyeMonitoriOSWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F4F0EB930F373F5DCCCA901E /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF49E0C9592D72818352388 /* PaywallView.swift */; };
 		FE9173344E9595930C3D4E91 /* DeyeCloud.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47EF5DC10801BF3ABC8243CE /* DeyeCloud.swift */; };
 /* End PBXBuildFile section */
 
@@ -157,12 +169,15 @@
 		323EF4BE3A519ACCFB993A6A /* MenuBarLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarLabel.swift; sourceTree = "<group>"; };
 		3278F7A27B9F1FD355028B09 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		38341145A91DF8DFD949717C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		3D9CF200B257A5BF270BC1E7 /* ProStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStore.swift; sourceTree = "<group>"; };
 		47A67A5DDE05652B89155E35 /* DeyeMonitoriOSWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = DeyeMonitoriOSWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		47EF5DC10801BF3ABC8243CE /* DeyeCloud.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeyeCloud.swift; sourceTree = "<group>"; };
 		4B6064DD4DEC870294EE7C65 /* DeyeMonitoriOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DeyeMonitoriOS.entitlements; sourceTree = "<group>"; };
 		4B6BD6FAA047A28CD8382D79 /* DeyeMonitorIOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeyeMonitorIOSApp.swift; sourceTree = "<group>"; };
 		4EEF45366E451575596AA5B6 /* ParamCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParamCatalog.swift; sourceTree = "<group>"; };
+		4FF49E0C9592D72818352388 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		575232D89521CAD8E14211A9 /* DeyeReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeyeReader.swift; sourceTree = "<group>"; };
+		5976D3B1D07F849C7755B9A7 /* ProAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProAccess.swift; sourceTree = "<group>"; };
 		5D5E68122C7854E3717D0BF3 /* Snapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snapshot.swift; sourceTree = "<group>"; };
 		6090DE5C85D59B3113B67E52 /* CloudSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSetupView.swift; sourceTree = "<group>"; };
 		619CC3A4B689A85A6C746C15 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
@@ -237,6 +252,7 @@
 				F220503D2B4F5BC7499B2B82 /* Common */,
 				B6F9A8C566578EC0923FEF3C /* Core */,
 				D7E1EDD3C9E76F74B062C8D8 /* iOS */,
+				BD7371719B3BB6A88E30993A /* Pro */,
 				39D1D3D02D5F7CDB27EC1FB0 /* Widget */,
 				4EC69CA6D8AC9CE93DB5DEF0 /* Products */,
 			);
@@ -268,6 +284,15 @@
 			path = Core;
 			sourceTree = "<group>";
 		};
+		BD7371719B3BB6A88E30993A /* Pro */ = {
+			isa = PBXGroup;
+			children = (
+				4FF49E0C9592D72818352388 /* PaywallView.swift */,
+				3D9CF200B257A5BF270BC1E7 /* ProStore.swift */,
+			);
+			path = Pro;
+			sourceTree = "<group>";
+		};
 		D7E1EDD3C9E76F74B062C8D8 /* iOS */ = {
 			isa = PBXGroup;
 			children = (
@@ -283,6 +308,7 @@
 				010CB140A28F71583D2F5C6E /* AppInfo.swift */,
 				22403D9313E4686B9E8B355E /* DeyeSummary.swift */,
 				323EF4BE3A519ACCFB993A6A /* MenuBarLabel.swift */,
+				5976D3B1D07F849C7755B9A7 /* ProAccess.swift */,
 				5D5E68122C7854E3717D0BF3 /* Snapshot.swift */,
 				20A506BB510B3680303EC946 /* WidgetViews.swift */,
 			);
@@ -503,6 +529,7 @@
 				8CF8A4DA3A984E12D96A275A /* IOSWidget.swift in Sources */,
 				97DAD7B93FD757D9BC5F7468 /* MenuBarLabel.swift in Sources */,
 				5DAB932E1099AE3794004D32 /* ParamCatalog.swift in Sources */,
+				459223621CBD5F44B65407E0 /* ProAccess.swift in Sources */,
 				A2FDBD3B926DE462CC12D55A /* Snapshot.swift in Sources */,
 				9DCE7CB23C4D4BF1B8D784CE /* SolarmanClient.swift in Sources */,
 				7D157889858CA28B84433D55 /* WidgetViews.swift in Sources */,
@@ -517,6 +544,7 @@
 				7B36B2FB2D4776C0A941A144 /* DeyeSummary.swift in Sources */,
 				F10AE84A117D417759BB04B5 /* MenuBarLabel.swift in Sources */,
 				A521CBB5DE02B08357D9A48C /* MonitorWidget.swift in Sources */,
+				C30A18918FCD48B36426501C /* ProAccess.swift in Sources */,
 				4898311D76AC0C41B7FBD930 /* Snapshot.swift in Sources */,
 				654ECE4452B8B84F8E0E1D64 /* WidgetViews.swift in Sources */,
 			);
@@ -538,6 +566,9 @@
 				1C154BE7BD751784825D1B0A /* MonitorStore.swift in Sources */,
 				9B1444A1FD0B78E658D0B462 /* ParamCatalog.swift in Sources */,
 				AAAEDFB97D3E2BCADFB27B45 /* ParametersView.swift in Sources */,
+				F4F0EB930F373F5DCCCA901E /* PaywallView.swift in Sources */,
+				66484D287B2D43B2FC119CE7 /* ProAccess.swift in Sources */,
+				7C29C57C0086928AC736B9AF /* ProStore.swift in Sources */,
 				456D189A1A93EEC87A5B279B /* ScreenshotMode.swift in Sources */,
 				0625CF53DD24E6FD20F434D7 /* Snapshot.swift in Sources */,
 				1158849FC418045517256E2F /* SolarmanClient.swift in Sources */,
@@ -560,6 +591,9 @@
 				2FEC4D1AC999F8B52C0D73F5 /* MenuBarLabel.swift in Sources */,
 				2FAAFDDAE7F55BBA7A60D9A8 /* MonitorStore.swift in Sources */,
 				BB67B5CCEBFC02F80F446586 /* ParamCatalog.swift in Sources */,
+				DB8ECEECD46A571019F1D2CC /* PaywallView.swift in Sources */,
+				B98ACB9EEF1C50B075E0D6AE /* ProAccess.swift in Sources */,
+				636052A8BF8C38FA21DC632A /* ProStore.swift in Sources */,
 				1D18CF3FB402A8E6C2D25604 /* Snapshot.swift in Sources */,
 				5D4820B2CFB706D94AF77AC4 /* SolarmanClient.swift in Sources */,
 				D2DE1BDDCE0B8459A5BD668E /* WidgetViews.swift in Sources */,
@@ -574,6 +608,7 @@
 				E8F1D56B84833BBA0532AFC8 /* DeyeSummary.swift in Sources */,
 				648C23637A1C06B35F757F5B /* MenuBarLabel.swift in Sources */,
 				1991B9B292908727A5411541 /* MonitorWidget.swift in Sources */,
+				AA1A9AFFB49276F9A6E26D17 /* ProAccess.swift in Sources */,
 				DF70F6F7CAF5067E2C9A6D3D /* Snapshot.swift in Sources */,
 				045527406735F7DD75B050BF /* WidgetViews.swift in Sources */,
 			);
@@ -595,6 +630,9 @@
 				74DBFF3AF515234887EC505C /* MonitorStore.swift in Sources */,
 				993AFDFE0073C47F2AEDAF01 /* ParamCatalog.swift in Sources */,
 				97D0371E9ECF1991B60C6B33 /* ParametersView.swift in Sources */,
+				7967F3E7031C54AE4F7BDC48 /* PaywallView.swift in Sources */,
+				C4A5F2C0454F64F839B1BD77 /* ProAccess.swift in Sources */,
+				11490DD35769290F4C5D458A /* ProStore.swift in Sources */,
 				655FD21237D90FC1F8CD53F0 /* ScreenshotMode.swift in Sources */,
 				5AE0403D1BFBEA4A37FED4BD /* Snapshot.swift in Sources */,
 				270BE3C33357453F944C5431 /* SolarmanClient.swift in Sources */,

@@ -155,7 +155,11 @@ final class MonitorStore: ObservableObject {
             case .failure(let e): localError = e.localizedDescription
             }
         }
-        if cloud != nil {
+        if cloud != nil, !ProAccess.isActive {
+            // Subscription ended: keep the login, but don't read the cloud.
+            if source == .cloud { summary = nil; registers = [:]; lastRead = nil; source = .local }
+            lastError = localError ?? "Deye Cloud (away from home) needs \(AppInfo.name) Pro"
+        } else if cloud != nil {
             if source == .cloud, summary != nil, Date().timeIntervalSince(lastCloudFetch) < DeyeCloud.minFetchInterval {
                 lastError = nil   // keep the cloud data we have; it can't be newer yet
                 finishRead(); return

@@ -27,8 +27,10 @@ targets:
       - App
       - Core
       - Common
+      - Pro
     dependencies:
       - target: DeyeMonitorWidget
+    scheme: {}   # shared, so CI's -scheme DeyeMonitor exists next to the StoreKit ones
     info:
       path: App/Info.plist
       properties:
@@ -86,8 +88,11 @@ targets:
         excludes: [Info.plist]
       - Core
       - Common
+      - Pro
     dependencies:
       - target: DeyeMonitorMASWidget
+    scheme:
+      storeKitConfiguration: StoreKit/SolarGlancePro-Mac.storekit
     info:
       path: MAS/App-Info.plist
       properties:
@@ -157,8 +162,11 @@ targets:
       - iOS/App
       - Core
       - Common
+      - Pro
     dependencies:
       - target: DeyeMonitoriOSWidget
+    scheme:
+      storeKitConfiguration: StoreKit/SolarGlancePro-iOS.storekit
     info:
       path: iOS/App/Info.plist
       properties:

@@ -49,11 +49,11 @@ struct LiveProvider: TimelineProvider {
                 liveError = "Not reachable — on home Wi-Fi?"
             }
         } else {
-            liveError = DeyeCloud.isConfigured ? nil : "Not set up"
+            liveError = DeyeCloud.isConfigured && ProAccess.isActive ? nil : "Not set up"
         }
 
-        // Away from home: Deye Cloud (minutes old, but works anywhere).
-        if DeyeCloud.isConfigured {
+        // Away from home: Deye Cloud (minutes old, but works anywhere). Pro only.
+        if DeyeCloud.isConfigured && ProAccess.isActive {
             switch DeyeCloud.fetchBlocking() {
             case .success(let r):
                 var s = r.summary
