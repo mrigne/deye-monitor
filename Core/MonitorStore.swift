@@ -81,6 +81,7 @@ final class MonitorStore: ObservableObject {
     func cloudConnected(_ config: DeyeCloud.Config, _ reading: DeyeCloud.Reading) {
         if demoMode { demoMode = false }
         cloud = config
+        lastError = nil   // e.g. the "set inverter IP" hint shown before cloud was set up
         if summary == nil || source == .cloud || !isLocalConfigured { apply(reading) }
         lastCloudFetch = Date()
         writeSnapshot()
@@ -161,7 +162,9 @@ final class MonitorStore: ObservableObject {
                 finishRead(); return
             }
             do {
-                let r = try await DeyeCloud.fetch()
+                // Unstructured on purpose: restart() (e.g. when the iPhone app becomes
+                // active) must not cancel a request that is already on its way.
+                let r = try await Task { try await DeyeCloud.fetch() }.value
                 lastCloudFetch = Date()
                 apply(r)
                 lastError = nil
