@@ -46,10 +46,10 @@ struct LiveProvider: TimelineProvider {
                                                 registers: r.raw, phases: r.phases))
                 return DeyeEntry(date: .now, summary: s, error: nil, registers: r.raw, phases: r.phases)
             } catch {
-                liveError = "Not reachable — on home Wi-Fi?"
+                liveError = String(localized: "Not reachable — on home Wi-Fi?")
             }
         } else {
-            liveError = DeyeCloud.isConfigured && ProAccess.isActive ? nil : "Not set up"
+            liveError = DeyeCloud.isConfigured && ProAccess.isActive ? nil : String(localized: "Not set up")
         }
 
         // Away from home: Deye Cloud (minutes old, but works anywhere). Pro only.
@@ -67,13 +67,13 @@ struct LiveProvider: TimelineProvider {
                     return DeyeEntry(date: .now, summary: s, error: nil, registers: r.raw, phases: r.phases)
                 }
             case .failure:
-                liveError = "No connection to inverter or Deye Cloud"
+                liveError = String(localized: "No connection to inverter or Deye Cloud")
             }
         }
 
         // Fall back to the last reading the app (or this widget) saved.
         guard let snap = SnapshotFile.read(), var s = snap.summary else {
-            return DeyeEntry(date: .now, summary: nil, error: liveError ?? "No data yet")
+            return DeyeEntry(date: .now, summary: nil, error: liveError ?? String(localized: "No data yet"))
         }
         if let t = snap.readAt { s.ageSeconds = Int(Date().timeIntervalSince(t)) }
         s.pollError = liveError
@@ -90,7 +90,7 @@ struct RefreshIntent: AppIntent {
 struct HomeWidgetView: View {
     let entry: DeyeEntry
     var body: some View {
-        DeyeWidgetView(entry: entry, hint: "Open \(AppInfo.name) and set the inverter IP and logger SN")
+        DeyeWidgetView(entry: entry, hint: String(localized: "Open \(AppInfo.name) and set the inverter IP and logger SN"))
             .overlay(alignment: .bottomTrailing) {
                 if entry.summary != nil {
                     Button(intent: RefreshIntent()) {
@@ -142,7 +142,8 @@ struct LockWidgetView: View {
 
     private var inline: some View {
         let s = entry.summary
-        return Text("☀︎ \(Fmt.powerShort(s?.pvPower))  🔋\(Fmt.percent(s?.batterySoc))  \(s?.gridOnline == false ? "⚡︎off" : "")")
+        let off = s?.gridOnline == false ? "⚡︎" + String(localized: "off") : ""
+        return Text(verbatim: "☀︎ \(Fmt.powerShort(s?.pvPower))  🔋\(Fmt.percent(s?.batterySoc))  \(off)")
     }
 
     private var rectangular: some View {
@@ -150,7 +151,7 @@ struct LockWidgetView: View {
         let params = ids.compactMap { ParamCatalog.find($0, phases: entry.phases) }
         return VStack(alignment: .leading, spacing: 1) {
             if entry.summary == nil || entry.registers.isEmpty {
-                Text(entry.error ?? "No data").font(.caption)
+                Text(entry.error ?? String(localized: "No data")).font(.caption)
             } else {
                 ForEach(params) { p in
                     let v = p.value(entry.registers)

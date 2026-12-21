@@ -75,7 +75,7 @@ struct ParametersView: View {
         }
     }
 
-    private func orderRow(_ title: String, ids: [String], inMenuBar: Bool) -> some View {
+    private func orderRow(_ title: LocalizedStringKey, ids: [String], inMenuBar: Bool) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 6) {
             Text(title).font(.caption).foregroundStyle(.secondary).frame(width: 62, alignment: .leading)
             ScrollView(.horizontal, showsIndicators: false) {

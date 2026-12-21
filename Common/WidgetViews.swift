@@ -27,7 +27,7 @@ struct DeyeWidgetView: View {
             } else {
                 VStack(spacing: 6) {
                     Image(systemName: "exclamationmark.triangle").font(.title2).foregroundStyle(.orange)
-                    Text(entry.error ?? "No data").font(.caption).multilineTextAlignment(.center)
+                    Text(entry.error ?? String(localized: "No data")).font(.caption).multilineTextAlignment(.center)
                     Text(hint)
                         .font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
                 }
@@ -81,8 +81,8 @@ private func updatedText(_ s: DeyeSummary, _ fetched: Date) -> Text {
 }
 
 private func gridValue(_ s: DeyeSummary) -> String {
-    if s.gridOnline == false { return "Off" }
-    guard let p = s.gridPower, abs(p) >= 1 else { return "0 W" }
+    if s.gridOnline == false { return String(localized: "Off") }
+    guard let p = s.gridPower, abs(p) >= 1 else { return Fmt.power(0) }
     return (p > 0 ? "↓ " : "↑ ") + Fmt.power(p)
 }
 
@@ -120,7 +120,7 @@ struct MediumView: View {
             VStack(spacing: 6) {
                 if let soc = s.batterySoc {
                     SocRing(soc: soc).frame(width: 64, height: 64)
-                    Text(s.batteryStatus ?? "").font(.caption2).foregroundStyle(.secondary)
+                    Text(Fmt.batteryState(s.batteryStatus) ?? "").font(.caption2).foregroundStyle(.secondary)
                 } else {
                     Image(systemName: "sun.max.fill").font(.largeTitle).foregroundStyle(.yellow)
                 }
@@ -139,7 +139,7 @@ struct MediumView: View {
                         .lineLimit(1)
                 }
                 HStack(spacing: 4) {
-                    Text("Today \(String(format: "%.1f", s.todayPvKwh ?? 0)) kWh ·")
+                    Text("Today \(Fmt.kwh(s.todayPvKwh ?? 0)) ·")
                     updatedText(s, date)
                     if s.pollError != nil {
                         Image(systemName: "exclamationmark.triangle.fill").foregroundStyle(.orange)

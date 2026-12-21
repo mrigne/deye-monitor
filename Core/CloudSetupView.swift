@@ -86,7 +86,7 @@ struct CloudSetupView: View {
         }
     }
 
-    private func field(_ title: String, text: Binding<String>) -> some View {
+    private func field(_ title: LocalizedStringKey, text: Binding<String>) -> some View {
         TextField(title, text: text)
             .autocorrectionDisabled()
             #if os(iOS)
@@ -103,7 +103,7 @@ struct CloudSetupView: View {
                 let (config, reading) = try await DeyeCloud.connect(appId: a, appSecret: s, login: l, password: p)
                 password = ""; appSecret = ""
                 let mins = max(0, Int(Date().timeIntervalSince(reading.collectedAt)) / 60)
-                result = "Connected. Latest cloud data is \(mins) min old."
+                result = String(localized: "Connected. Latest cloud data is \(mins) min old.")
                 onConnected(config, reading)
             } catch {
                 self.error = Self.explain(error)
@@ -116,10 +116,10 @@ struct CloudSetupView: View {
         let msg = error.localizedDescription
         let lower = msg.lowercased()
         if lower.contains("appid") || lower.contains("appsecret") || lower.contains("app secret") {
-            return "App ID or App Secret is wrong — copy them again from developer.deyecloud.com → App."
+            return String(localized: "App ID or App Secret is wrong — copy them again from developer.deyecloud.com → App.")
         }
         if lower.contains("password") || lower.contains("account") || lower.contains("user") {
-            return "Deye Cloud login or password is wrong (\(msg))."
+            return String(localized: "Deye Cloud login or password is wrong (\(msg)).")
         }
         return msg
     }

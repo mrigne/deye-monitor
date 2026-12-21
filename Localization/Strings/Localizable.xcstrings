@@ -1,0 +1,2183 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%.0f %%": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f %%"
+          }
+        }
+      }
+    },
+    "%.0f Ah": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f А·год"
+          }
+        }
+      }
+    },
+    "%.0f V": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f В"
+          }
+        }
+      }
+    },
+    "%.0f W": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f Вт"
+          }
+        }
+      }
+    },
+    "%.0f Wh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0f Вт·год"
+          }
+        }
+      }
+    },
+    "%.0fAh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0fА·год"
+          }
+        }
+      }
+    },
+    "%.0fV": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0fВ"
+          }
+        }
+      }
+    },
+    "%.0fW": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0fВт"
+          }
+        }
+      }
+    },
+    "%.0fWh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.0fВт·год"
+          }
+        }
+      }
+    },
+    "%.1f V": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f В"
+          }
+        }
+      }
+    },
+    "%.1f kW": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f кВт"
+          }
+        }
+      }
+    },
+    "%.1f kWh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f кВт·год"
+          }
+        }
+      }
+    },
+    "%.1f °C": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1f °C"
+          }
+        }
+      }
+    },
+    "%.1fA": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1fА"
+          }
+        }
+      }
+    },
+    "%.1fkW": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1fкВт"
+          }
+        }
+      }
+    },
+    "%.1fkWh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.1fкВт·год"
+          }
+        }
+      }
+    },
+    "%.2f A": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%.2f А"
+          }
+        }
+      }
+    },
+    "%@ Parameters": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — параметри"
+          }
+        }
+      }
+    },
+    "%@ Pro": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Pro"
+          }
+        }
+      }
+    },
+    "%@ is not running": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ не запущено"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld s": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld с"
+          }
+        }
+      }
+    },
+    "%lld-phase": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-фазний"
+          }
+        }
+      }
+    },
+    "%lldh %lldm ago": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$lldh %2$lldm ago"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld год %lld хв тому"
+          }
+        }
+      }
+    },
+    "%lldm ago": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld хв тому"
+          }
+        }
+      }
+    },
+    "%llds ago": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld с тому"
+          }
+        }
+      }
+    },
+    "10 s": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 с"
+          }
+        }
+      }
+    },
+    "1234567890": {
+      "shouldTranslate": false
+    },
+    "192.168.1.100": {
+      "shouldTranslate": false
+    },
+    "2 min": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2 хв"
+          }
+        }
+      }
+    },
+    "30 s": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 с"
+          }
+        }
+      }
+    },
+    "5 min": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 хв"
+          }
+        }
+      }
+    },
+    "60 s": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 с"
+          }
+        }
+      }
+    },
+    "About": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Про застосунок"
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Акаунт"
+          }
+        }
+      }
+    },
+    "Active": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Активна"
+          }
+        }
+      }
+    },
+    "Add the %@ widget from the Home Screen or Lock Screen editor. Widgets refresh roughly every 15 minutes (iOS limit); tap ↻ on the widget to read now.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Додайте віджет %@ у редакторі екрана «Додому» або заблокованого екрана. Віджети оновлюються приблизно раз на 15 хвилин (обмеження iOS); натисніть ↻ на віджеті, щоб оновити зараз."
+          }
+        }
+      }
+    },
+    "App": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Застосунок"
+          }
+        }
+      }
+    },
+    "App ID": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App ID"
+          }
+        }
+      }
+    },
+    "App ID or App Secret is wrong — copy them again from developer.deyecloud.com → App.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неправильний App ID або App Secret — скопіюйте їх ще раз на developer.deyecloud.com → App."
+          }
+        }
+      }
+    },
+    "App Secret": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Secret"
+          }
+        }
+      }
+    },
+    "Auto-detect": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автовизначення"
+          }
+        }
+      }
+    },
+    "Away from home": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поза домом"
+          }
+        }
+      }
+    },
+    "Away from home: Deye Cloud": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поза домом: Deye Cloud"
+          }
+        }
+      }
+    },
+    "Bad frame from logger: %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошкоджений пакет від логера: %@"
+          }
+        }
+      }
+    },
+    "Battery": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея"
+          }
+        }
+      }
+    },
+    "Battery and grid at a glance. Pick the rectangular widget's values in the app.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Батарея і мережа одним поглядом. Значення для прямокутного віджета обирайте в застосунку."
+          }
+        }
+      }
+    },
+    "Battery capacity": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ємність батареї"
+          }
+        }
+      }
+    },
+    "Battery charge": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряд батареї"
+          }
+        }
+      }
+    },
+    "Battery current": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Струм батареї"
+          }
+        }
+      }
+    },
+    "Battery depth of discharge": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Глибина розряду батареї"
+          }
+        }
+      }
+    },
+    "Battery nominal voltage": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Номінальна напруга батареї"
+          }
+        }
+      }
+    },
+    "Battery power (+charge / −discharge)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність батареї (+заряд / −розряд)"
+          }
+        }
+      }
+    },
+    "Battery state": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стан батареї"
+          }
+        }
+      }
+    },
+    "Battery usable energy": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Корисна енергія батареї"
+          }
+        }
+      }
+    },
+    "Battery voltage": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напруга батареї"
+          }
+        }
+      }
+    },
+    "Can't connect to logger: %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдається підключитися до логера: %@"
+          }
+        }
+      }
+    },
+    "Can't resolve inverter address: %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдається знайти адресу інвертора: %@"
+          }
+        }
+      }
+    },
+    "Charging": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряджається"
+          }
+        }
+      }
+    },
+    "Chg": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Заряд"
+          }
+        }
+      }
+    },
+    "Choose **App → Create App** (any name), then copy the **App ID** and **App Secret** below.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оберіть **App → Create App** (назва будь-яка) і скопіюйте **App ID** та **App Secret** нижче."
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Закрити"
+          }
+        }
+      }
+    },
+    "Cloud data is delayed. The data logger uploads to Deye Cloud every 3–5 minutes, so values away from home can be more than 5 minutes old. At home the app keeps reading the inverter directly.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дані з хмари запізнюються. Логер надсилає їх у Deye Cloud раз на 3–5 хвилин, тож поза домом значення можуть бути старші за 5 хвилин. Удома застосунок і далі читає інвертор напряму."
+          }
+        }
+      }
+    },
+    "Connect": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключити"
+          }
+        }
+      }
+    },
+    "Connect via Deye Cloud": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключити через Deye Cloud"
+          }
+        }
+      }
+    },
+    "Connected": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключено"
+          }
+        }
+      }
+    },
+    "Connected. Latest cloud data is %lld min old.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключено. Останнім даним із хмари %lld хв."
+          }
+        }
+      }
+    },
+    "Connecting…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключення…"
+          }
+        }
+      }
+    },
+    "Connection at home": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підключення вдома"
+          }
+        }
+      }
+    },
+    "Consumed": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спожито"
+          }
+        }
+      }
+    },
+    "Couldn't load subscription options from the App Store. Check your internet connection and try again.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдалося завантажити варіанти підписки з App Store. Перевірте інтернет і спробуйте ще раз."
+          }
+        }
+      }
+    },
+    "DC temperature": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Температура DC"
+          }
+        }
+      }
+    },
+    "Demo mode (sample data)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Демо-режим (приклад даних)"
+          }
+        }
+      }
+    },
+    "Demo mode — sample data. Turn it off in Settings.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Демо-режим — приклад даних. Вимкнути можна в Налаштуваннях."
+          }
+        }
+      }
+    },
+    "Deye Cloud": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud"
+          }
+        }
+      }
+    },
+    "Deye Cloud (away from home) needs %@ Pro": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Для Deye Cloud (поза домом) потрібен %@ Pro"
+          }
+        }
+      }
+    },
+    "Deye Cloud email or username": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email або логін Deye Cloud"
+          }
+        }
+      }
+    },
+    "Deye Cloud is not set up": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud не налаштовано"
+          }
+        }
+      }
+    },
+    "Deye Cloud login or password is wrong (%@).": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неправильний логін або пароль Deye Cloud (%@)."
+          }
+        }
+      }
+    },
+    "Deye Cloud password": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль Deye Cloud"
+          }
+        }
+      }
+    },
+    "Deye Cloud · data %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud · дані %@"
+          }
+        }
+      }
+    },
+    "Deye Cloud: %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud: %@"
+          }
+        }
+      }
+    },
+    "Deye Cloud: on": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud: увімкнено"
+          }
+        }
+      }
+    },
+    "Deye Cloud: unexpected response": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deye Cloud: неочікувана відповідь"
+          }
+        }
+      }
+    },
+    "Dis": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розряд"
+          }
+        }
+      }
+    },
+    "Discharging": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Розряджається"
+          }
+        }
+      }
+    },
+    "Disconnect Deye Cloud": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відключити Deye Cloud"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Готово"
+          }
+        }
+      }
+    },
+    "Enter your inverter's IP address and the data logger serial number to start, or connect Deye Cloud to see it from anywhere.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щоб почати, введіть IP-адресу інвертора і серійний номер логера або підключіть Deye Cloud, щоб бачити його звідусіль."
+          }
+        }
+      }
+    },
+    "Export": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Експорт"
+          }
+        }
+      }
+    },
+    "Export %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Експорт %@"
+          }
+        }
+      }
+    },
+    "Exported": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Віддано в мережу"
+          }
+        }
+      }
+    },
+    "Generator power": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність генератора"
+          }
+        }
+      }
+    },
+    "Get %@ Pro": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримати %@ Pro"
+          }
+        }
+      }
+    },
+    "Get Pro…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримати Pro…"
+          }
+        }
+      }
+    },
+    "Get your free API key (once, ~2 min)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отримайте безкоштовний API-ключ (один раз, ~2 хв)"
+          }
+        }
+      }
+    },
+    "Grid": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мережа"
+          }
+        }
+      }
+    },
+    "Grid export": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Експорт у мережу"
+          }
+        }
+      }
+    },
+    "Grid export today": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Експорт у мережу сьогодні"
+          }
+        }
+      }
+    },
+    "Grid import": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Імпорт з мережі"
+          }
+        }
+      }
+    },
+    "Grid import today": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Імпорт з мережі сьогодні"
+          }
+        }
+      }
+    },
+    "Grid off": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Світла немає"
+          }
+        }
+      }
+    },
+    "Grid on": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Світло є"
+          }
+        }
+      }
+    },
+    "Grid power (+import / −export)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність мережі (+імпорт / −експорт)"
+          }
+        }
+      }
+    },
+    "Grid status": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Стан мережі"
+          }
+        }
+      }
+    },
+    "Grid voltage": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напруга мережі"
+          }
+        }
+      }
+    },
+    "Heatsink temperature": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Температура радіатора"
+          }
+        }
+      }
+    },
+    "Hide": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сховати"
+          }
+        }
+      }
+    },
+    "Home and Lock Screen widgets keep updating off your home Wi‑Fi.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Віджети на екрані «Додому» і заблокованому екрані оновлюються й поза домашнім Wi‑Fi."
+          }
+        }
+      }
+    },
+    "Home load": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Споживання дому"
+          }
+        }
+      }
+    },
+    "Idle": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Простій"
+          }
+        }
+      }
+    },
+    "Import": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Імпорт"
+          }
+        }
+      }
+    },
+    "Import %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Імпорт %@"
+          }
+        }
+      }
+    },
+    "Imported": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Взято з мережі"
+          }
+        }
+      }
+    },
+    "Inverter": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інвертор"
+          }
+        }
+      }
+    },
+    "Inverter IP": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP інвертора"
+          }
+        }
+      }
+    },
+    "Inverter IP, e.g. 192.168.1.50": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IP інвертора, напр. 192.168.1.50"
+          }
+        }
+      }
+    },
+    "Inverter Modbus exception %u": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помилка Modbus інвертора %u"
+          }
+        }
+      }
+    },
+    "Inverter type": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тип інвертора"
+          }
+        }
+      }
+    },
+    "Inverter values": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значення інвертора"
+          }
+        }
+      }
+    },
+    "Launch at login": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Запускати під час входу"
+          }
+        }
+      }
+    },
+    "Load": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Споживання"
+          }
+        }
+      }
+    },
+    "Load L1": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Споживання L1"
+          }
+        }
+      }
+    },
+    "Load L2": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Споживання L2"
+          }
+        }
+      }
+    },
+    "Load L3": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Споживання L3"
+          }
+        }
+      }
+    },
+    "Load today": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спожито сьогодні"
+          }
+        }
+      }
+    },
+    "Lock": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Блокування"
+          }
+        }
+      }
+    },
+    "Logger SN": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SN логера"
+          }
+        }
+      }
+    },
+    "Logger closed the connection": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Логер розірвав з'єднання"
+          }
+        }
+      }
+    },
+    "Logger did not answer (timeout)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Логер не відповів (тайм-аут)"
+          }
+        }
+      }
+    },
+    "Logger serial number": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Серійний номер логера"
+          }
+        }
+      }
+    },
+    "Manage subscription": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Керувати підпискою"
+          }
+        }
+      }
+    },
+    "Manage…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Керувати…"
+          }
+        }
+      }
+    },
+    "Menu bar": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рядок меню"
+          }
+        }
+      }
+    },
+    "My parameters": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Мої параметри"
+          }
+        }
+      }
+    },
+    "New Pro features come to your subscription as they ship.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нові можливості Pro з'являтимуться у вашій підписці з оновленнями."
+          }
+        }
+      }
+    },
+    "Next outage %@–%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Next outage %1$@–%2$@"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Наступне відключення %@–%@"
+          }
+        }
+      }
+    },
+    "No connection to inverter or Deye Cloud": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає зв'язку з інвертором чи Deye Cloud"
+          }
+        }
+      }
+    },
+    "No data": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає даних"
+          }
+        }
+      }
+    },
+    "No data yet": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ще немає даних"
+          }
+        }
+      }
+    },
+    "No inverter found in your Deye Cloud plant": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У вашій станції Deye Cloud не знайдено інвертора"
+          }
+        }
+      }
+    },
+    "No plant found in this Deye Cloud account. Add your logger in the Deye Cloud app first.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У цьому акаунті Deye Cloud немає станції. Спершу додайте логер у застосунку Deye Cloud."
+          }
+        }
+      }
+    },
+    "No route to host — allow %@ in System Settings → Privacy & Security → Local Network": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає маршруту до інвертора — дозвольте %@ у Системних параметрах → Приватність і безпека → Локальна мережа"
+          }
+        }
+      }
+    },
+    "Not reachable — on home Wi-Fi?": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недоступний — ви в домашньому Wi‑Fi?"
+          }
+        }
+      }
+    },
+    "Not set up": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не налаштовано"
+          }
+        }
+      }
+    },
+    "Now": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зараз"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вимк."
+          }
+        }
+      }
+    },
+    "Offline": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Немає"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Увімк."
+          }
+        }
+      }
+    },
+    "Open %@ and set the inverter IP and logger SN": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте %@ і вкажіть IP інвертора та SN логера"
+          }
+        }
+      }
+    },
+    "Open %@ in the menu bar and set the inverter IP and logger SN": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте %@ у рядку меню і вкажіть IP інвертора та SN логера"
+          }
+        }
+      }
+    },
+    "Open developer.deyecloud.com": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрити developer.deyecloud.com"
+          }
+        }
+      }
+    },
+    "Open the Deye developer site and sign in with the same Deye Cloud account.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте сайт для розробників Deye і увійдіть тим самим акаунтом Deye Cloud."
+          }
+        }
+      }
+    },
+    "Outage at a glance": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відключення одним поглядом"
+          }
+        }
+      }
+    },
+    "Outage now, until %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відключення зараз, до %@"
+          }
+        }
+      }
+    },
+    "PRO": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PRO"
+          }
+        }
+      }
+    },
+    "PV": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PV"
+          }
+        }
+      }
+    },
+    "PV1 power": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність PV1"
+          }
+        }
+      }
+    },
+    "PV2 power": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність PV2"
+          }
+        }
+      }
+    },
+    "Panel": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель"
+          }
+        }
+      }
+    },
+    "Parameters": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Параметри"
+          }
+        }
+      }
+    },
+    "Parameters…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Параметри…"
+          }
+        }
+      }
+    },
+    "Plant": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Станція"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Quit": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вийти"
+          }
+        }
+      }
+    },
+    "Raw registers (unscaled)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сирі регістри (без масштабу)"
+          }
+        }
+      }
+    },
+    "Read %@ · every %llds": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Read %1$@ · every %2$llds"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прочитано %@ · кожні %lld с"
+          }
+        }
+      }
+    },
+    "Read every": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Читати кожні"
+          }
+        }
+      }
+    },
+    "Read the inverter now": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Прочитати інвертор зараз"
+          }
+        }
+      }
+    },
+    "Reading inverter…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Читаю інвертор…"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оновити"
+          }
+        }
+      }
+    },
+    "Refresh every": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оновлювати кожні"
+          }
+        }
+      }
+    },
+    "Region": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регіон"
+          }
+        }
+      }
+    },
+    "Register %u": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Регістр %u"
+          }
+        }
+      }
+    },
+    "Renews or ends %@": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Поновиться або закінчиться %@"
+          }
+        }
+      }
+    },
+    "Restore purchases": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновити покупки"
+          }
+        }
+      }
+    },
+    "SN must be digits": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SN має складатися з цифр"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберегти"
+          }
+        }
+      }
+    },
+    "Save & Connect": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Зберегти й підключити"
+          }
+        }
+      }
+    },
+    "Search parameters": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошук параметрів"
+          }
+        }
+      }
+    },
+    "See whether the grid is on at home and how full the battery is, wherever you are.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Бачте, чи є вдома світло і скільки заряду в батареї, де б ви не були."
+          }
+        }
+      }
+    },
+    "Set inverter IP and logger serial in Settings": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вкажіть IP інвертора і серійний номер логера в Налаштуваннях"
+          }
+        }
+      }
+    },
+    "Set up connection": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштувати підключення"
+          }
+        }
+      }
+    },
+    "Set up…": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштувати…"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Налаштування"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати"
+          }
+        }
+      }
+    },
+    "Show raw registers": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Показати сирі регістри"
+          }
+        }
+      }
+    },
+    "Single-phase": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Однофазний"
+          }
+        }
+      }
+    },
+    "Solar": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сонце"
+          }
+        }
+      }
+    },
+    "Solar power": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потужність сонця"
+          }
+        }
+      }
+    },
+    "Solar today": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сонце сьогодні"
+          }
+        }
+      }
+    },
+    "Solar, battery, load and grid from your inverter.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сонце, батарея, споживання і мережа з вашого інвертора."
+          }
+        }
+      }
+    },
+    "Solar, battery, load and grid read directly from your inverter.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сонце, батарея, споживання і мережа напряму з вашого інвертора."
+          }
+        }
+      }
+    },
+    "Solar, battery, load and grid through Deye Cloud when you're away from home.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сонце, батарея, споживання і мережа через Deye Cloud, коли ви не вдома."
+          }
+        }
+      }
+    },
+    "Supports development": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтримка розробки"
+          }
+        }
+      }
+    },
+    "The phone must be on the same Wi-Fi as the inverter's data logger. Allow Local Network access when iOS asks.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Телефон має бути в тому самому Wi‑Fi, що й логер інвертора. Дозвольте доступ до локальної мережі, коли iOS запитає."
+          }
+        }
+      }
+    },
+    "Three-phase": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Трифазний"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сьогодні"
+          }
+        }
+      }
+    },
+    "Today %@ ·": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сьогодні %@ ·"
+          }
+        }
+      }
+    },
+    "Today, kWh": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сьогодні, кВт·год"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спробувати ще"
+          }
+        }
+      }
+    },
+    "Try demo (no inverter needed)": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Спробувати демо (інвертор не потрібен)"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тип"
+          }
+        }
+      }
+    },
+    "Used automatically when the inverter isn't reachable on your Wi-Fi. Cloud data can be more than 5 minutes old.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вмикається автоматично, коли інвертор недоступний через ваш Wi‑Fi. Дані з хмари можуть бути старші за 5 хвилин."
+          }
+        }
+      }
+    },
+    "Values appear after the first successful read.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значення з'являться після першого успішного читання."
+          }
+        }
+      }
+    },
+    "Values from the last read. Menu bar order follows the order you enable items; use ‹ › above to reorder.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Значення з останнього читання. Порядок у рядку меню — у порядку ввімкнення; змінити його можна кнопками ‹ › вгорі."
+          }
+        }
+      }
+    },
+    "Voltage L1": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напруга L1"
+          }
+        }
+      }
+    },
+    "Voltage L2": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напруга L2"
+          }
+        }
+      }
+    },
+    "Voltage L3": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Напруга L3"
+          }
+        }
+      }
+    },
+    "Widgets everywhere": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Віджети всюди"
+          }
+        }
+      }
+    },
+    "Works with Deye and Sunsynk hybrid inverters through the Solarman Wi‑Fi data logger. Not affiliated with or endorsed by Deye or Sunsynk.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Працює з гібридними інверторами Deye і Sunsynk через Wi‑Fi-логер Solarman. Не пов'язаний з Deye чи Sunsynk і не схвалений ними."
+          }
+        }
+      }
+    },
+    "Your inverter from anywhere": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш інвертор звідусіль"
+          }
+        }
+      }
+    },
+    "Your inverter must be in the **Deye Cloud** app (log in there once; if you only use Solarman Smart, add the logger in Deye Cloud).": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ваш інвертор має бути в застосунку **Deye Cloud** (увійдіть туди хоча б раз; якщо користуєтеся лише Solarman Smart, додайте логер у Deye Cloud)."
+          }
+        }
+      }
+    },
+    "Your password is not stored: the app keeps only its SHA‑256 hash and the session token, in the Keychain. Data goes only to Deye Cloud.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пароль не зберігається: застосунок тримає лише його SHA‑256-хеш і токен сесії у Зв'язці ключів. Дані йдуть тільки до Deye Cloud."
+          }
+        }
+      }
+    },
+    "nothing selected": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "нічого не обрано"
+          }
+        }
+      }
+    },
+    "off": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "немає"
+          }
+        }
+      }
+    },
+    "timed out": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "тайм-аут"
+          }
+        }
+      }
+    },
+    "“App” adds the value to the main screen. “Lock” shows it on the rectangular Lock Screen widget (first 3).": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Застосунок» додає значення на головний екран. «Блокування» показує його в прямокутному віджеті заблокованого екрана (перші 3)."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

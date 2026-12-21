@@ -8,6 +8,7 @@ options:
     macOS: "14.0"
     iOS: "17.0"
   createIntermediateGroups: true
+  developmentLanguage: en
 
 settings:
   base:
@@ -18,6 +19,8 @@ settings:
     CODE_SIGN_IDENTITY: "-"
     DEVELOPMENT_TEAM: ""
     ENABLE_HARDENED_RUNTIME: NO
+    SWIFT_EMIT_LOC_STRINGS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
 
 targets:
   DeyeMonitor:
@@ -28,6 +31,7 @@ targets:
       - Core
       - Common
       - Pro
+      - Localization/Strings
     dependencies:
       - target: DeyeMonitorWidget
     scheme: {}   # shared, so CI's -scheme DeyeMonitor exists next to the StoreKit ones
@@ -56,6 +60,7 @@ targets:
     sources:
       - Widget
       - Common
+      - Localization/Strings
     info:
       path: Widget/Info.plist
       properties:
@@ -89,6 +94,8 @@ targets:
       - Core
       - Common
       - Pro
+      - Localization/Strings
+      - Localization/InfoPlist
     dependencies:
       - target: DeyeMonitorMASWidget
     scheme:
@@ -129,6 +136,7 @@ targets:
       - path: Widget
         excludes: [Info.plist, DeyeMonitorWidget.entitlements]
       - Common
+      - Localization/Strings
     info:
       path: MAS/Widget-Info.plist
       properties:
@@ -163,6 +171,8 @@ targets:
       - Core
       - Common
       - Pro
+      - Localization/Strings
+      - Localization/InfoPlist
     dependencies:
       - target: DeyeMonitoriOSWidget
     scheme:
@@ -204,6 +214,8 @@ targets:
       - path: Core
         excludes: [MonitorStore.swift]
       - Common
+      - Localization/Strings
+      - Localization/InfoPlist
     info:
       path: iOS/Widget/Info.plist
       properties:

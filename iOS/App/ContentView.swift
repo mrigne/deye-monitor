@@ -33,7 +33,7 @@ struct ContentView: View {
                     Section {
                         HStack {
                             if store.isReading { ProgressView() }
-                            Text(store.lastError ?? "Reading inverter…").foregroundStyle(.secondary)
+                            Text(store.lastError ?? String(localized: "Reading inverter…")).foregroundStyle(.secondary)
                         }
                     }
                 }
@@ -71,7 +71,7 @@ struct ContentView: View {
                 VStack(alignment: .leading) {
                     Text(online ? "Grid on" : "Grid off").font(.headline)
                     if let v = s.gridVoltage, online {
-                        Text(String(format: "%.0f V", v)).font(.caption).foregroundStyle(.secondary)
+                        Text(Fmt.f(String(localized: "%.0f V"), v)).font(.caption).foregroundStyle(.secondary)
                     }
                 }
                 .foregroundStyle(online ? .green : .red)
@@ -99,11 +99,11 @@ struct ContentView: View {
         Section("Now") {
             row("Solar", "sun.max.fill", .yellow, Fmt.power(s.pvPower))
             row("Home load", "house.fill", .blue, Fmt.power(s.loadPower))
-            row(gridTitle(s), "powerplug.fill", .orange, s.gridOnline == false ? "Off" : Fmt.power(s.gridPower))
+            row(gridTitle(s), "powerplug.fill", .orange, s.gridOnline == false ? String(localized: "Off") : Fmt.power(s.gridPower))
             if let soc = s.batterySoc {
                 row("Battery", Fmt.batterySymbol(soc), soc < 20 ? .red : soc < 50 ? .orange : .green,
                     "\(Fmt.percent(soc)) · \(Fmt.power(s.batteryPower))")
-                if let st = s.batteryStatus { row("Battery state", "arrow.left.arrow.right", .secondary, st) }
+                if let st = Fmt.batteryState(s.batteryStatus) { row("Battery state", "arrow.left.arrow.right", .secondary, st) }
             }
         }
     }
@@ -121,20 +121,28 @@ struct ContentView: View {
         Section("My parameters") {
             ForEach(store.panelParams, id: \.self) { id in
                 if let p = store.param(id) {
-                    row(p.title, p.symbol, .accentColor, p.display(store.value(p)))
+                    row(verbatim: p.title, p.symbol, .accentColor, p.display(store.value(p)))
                 }
             }
         }
     }
 
-    private func gridTitle(_ s: DeyeSummary) -> String {
+    private func gridTitle(_ s: DeyeSummary) -> LocalizedStringKey {
         guard let p = s.gridPower, s.gridOnline != false else { return "Grid" }
         return p > 0 ? "Grid import" : p < 0 ? "Grid export" : "Grid"
     }
 
-    private func row(_ title: String, _ symbol: String, _ color: Color, _ value: String) -> some View {
+    private func row(_ title: LocalizedStringKey, _ symbol: String, _ color: Color, _ value: String) -> some View {
+        row(Text(title), symbol, color, value)
+    }
+
+    private func row(verbatim title: String, _ symbol: String, _ color: Color, _ value: String) -> some View {
+        row(Text(verbatim: title), symbol, color, value)
+    }
+
+    private func row(_ title: Text, _ symbol: String, _ color: Color, _ value: String) -> some View {
         HStack {
-            Label { Text(title) } icon: { Image(systemName: symbol).foregroundStyle(color) }
+            Label { title } icon: { Image(systemName: symbol).foregroundStyle(color) }
             Spacer()
             Text(value).monospacedDigit().foregroundStyle(.secondary)
         }
@@ -167,7 +175,7 @@ struct SettingsView: View {
                     NavigationLink {
                         CloudSettingsScreen().environmentObject(store).environmentObject(pro)
                     } label: {
-                        LabeledContent("Deye Cloud", value: !pro.isPro ? "Pro" : store.cloud == nil ? "Off" : "On")
+                        LabeledContent("Deye Cloud", value: !pro.isPro ? "Pro" : store.cloud == nil ? String(localized: "Off") : String(localized: "On"))
                     }
                 } header: { Text("Away from home") } footer: {
                     Text("Used automatically when the inverter isn't reachable on your Wi-Fi. Cloud data can be more than 5 minutes old.")
@@ -175,7 +183,7 @@ struct SettingsView: View {
                 Section {
                     if pro.isPro {
                         LabeledContent("\(AppInfo.name) Pro", value: pro.activeUntil.map {
-                            "Renews or ends \($0.formatted(date: .abbreviated, time: .omitted))" } ?? "Active")
+                            String(localized: "Renews or ends \($0.formatted(date: .abbreviated, time: .omitted))") } ?? String(localized: "Active"))
                         Button("Manage subscription") { manageSubscription = true }
                     } else {
                         NavigationLink("Get \(AppInfo.name) Pro") { PaywallView() }
@@ -272,7 +280,7 @@ struct ParametersView: View {
         }
     }
 
-    private func chip(_ title: String, on: Bool, set: @escaping (Bool) -> Void) -> some View {
+    private func chip(_ title: LocalizedStringKey, on: Bool, set: @escaping (Bool) -> Void) -> some View {
         Button { set(!on) } label: {
             Label(title, systemImage: on ? "checkmark.circle.fill" : "circle")
                 .font(.caption)

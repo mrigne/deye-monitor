@@ -6,5 +6,5 @@ enum AppInfo {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Deye Monitor"
     }
 
-    static let compatibility = "Works with Deye and Sunsynk hybrid inverters through the Solarman Wi‑Fi data logger. Not affiliated with or endorsed by Deye or Sunsynk."
+    static let compatibility = String(localized: "Works with Deye and Sunsynk hybrid inverters through the Solarman Wi‑Fi data logger. Not affiliated with or endorsed by Deye or Sunsynk.")
 }

@@ -42,19 +42,19 @@ enum Fmt {
     static func power(_ w: Double?) -> String {
         guard let w else { return "—" }
         let a = abs(w)
-        return a >= 1000 ? String(format: "%.1f kW", a / 1000) : String(format: "%.0f W", a)
+        return a >= 1000 ? Fmt.f(String(localized: "%.1f kW"), a / 1000) : Fmt.f(String(localized: "%.0f W"), a)
     }
 
     /// Compact for the menu bar: 850W, 2.3kW
     static func powerShort(_ w: Double?) -> String {
         guard let w else { return "—" }
         let a = abs(w)
-        return a >= 1000 ? String(format: "%.1fkW", a / 1000) : String(format: "%.0fW", a)
+        return a >= 1000 ? Fmt.f(String(localized: "%.1fkW"), a / 1000) : Fmt.f(String(localized: "%.0fW"), a)
     }
 
     static func kwh(_ v: Double?) -> String {
         guard let v else { return "—" }
-        return String(format: "%.1f kWh", v)
+        return Fmt.f(String(localized: "%.1f kWh"), v)
     }
 
     static func percent(_ v: Double?) -> String {
@@ -64,9 +64,24 @@ enum Fmt {
 
     static func age(_ seconds: Int?) -> String {
         guard let s = seconds else { return "—" }
-        if s < 60 { return "\(s)s ago" }
-        if s < 3600 { return "\(s / 60)m ago" }
-        return "\(s / 3600)h \(s % 3600 / 60)m ago"
+        if s < 60 { return String(localized: "\(s)s ago") }
+        if s < 3600 { return String(localized: "\(s / 60)m ago") }
+        return String(localized: "\(s / 3600)h \(s % 3600 / 60)m ago")
+    }
+
+    /// Number with a localized format (decimal comma where the language uses one).
+    static func f(_ format: String, _ v: Double) -> String {
+        String(format: format, locale: .current, v)
+    }
+
+    /// The reader stores the battery state in English; show it in the user's language.
+    static func batteryState(_ s: String?) -> String? {
+        switch s {
+        case "Charging": return String(localized: "Charging")
+        case "Discharging": return String(localized: "Discharging")
+        case "Idle": return String(localized: "Idle")
+        default: return s
+        }
     }
 
     static func batterySymbol(_ soc: Double?) -> String {
@@ -102,9 +117,9 @@ enum Fmt {
     static func outageLine(_ o: DeyeSummary.Outage?) -> String? {
         guard let o else { return nil }
         switch o.status {
-        case "active": return "Outage now, until \(time(o.endTime))"
+        case "active": return String(localized: "Outage now, until \(time(o.endTime))")
         case "upcoming":
-            if o.nextStart != nil { return "Next outage \(time(o.nextStart))–\(time(o.nextEnd))" }
+            if o.nextStart != nil { return String(localized: "Next outage \(time(o.nextStart))–\(time(o.nextEnd))") }
             return nil
         default: return nil
         }

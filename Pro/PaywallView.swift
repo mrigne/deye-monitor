@@ -44,16 +44,16 @@ struct PaywallView: View {
                 Image(systemName: "sun.max.circle.fill")
                     .font(.system(size: 54))
                     .foregroundStyle(.yellow, .orange.opacity(0.25))
-                Text("\(AppInfo.name) Pro").font(.title.bold())
+                Text(verbatim: "\(AppInfo.name) Pro").font(.title.bold())
                 VStack(alignment: .leading, spacing: 10) {
-                    feature("globe", "Your inverter from anywhere",
-                            "Solar, battery, load and grid through Deye Cloud when you're away from home.")
-                    feature("rectangle.on.rectangle", "Widgets everywhere",
-                            "Home and Lock Screen widgets keep updating off your home Wi‑Fi.")
-                    feature("powerplug", "Outage at a glance",
-                            "See whether the grid is on at home and how full the battery is, wherever you are.")
-                    feature("heart", "Supports development",
-                            "New Pro features come to your subscription as they ship.")
+                    feature("globe", String(localized: "Your inverter from anywhere"),
+                            String(localized: "Solar, battery, load and grid through Deye Cloud when you're away from home."))
+                    feature("rectangle.on.rectangle", String(localized: "Widgets everywhere"),
+                            String(localized: "Home and Lock Screen widgets keep updating off your home Wi‑Fi."))
+                    feature("powerplug", String(localized: "Outage at a glance"),
+                            String(localized: "See whether the grid is on at home and how full the battery is, wherever you are."))
+                    feature("heart", String(localized: "Supports development"),
+                            String(localized: "New Pro features come to your subscription as they ship."))
                 }
                 .padding(.horizontal)
             }
@@ -65,9 +65,12 @@ struct PaywallView: View {
         .subscriptionStorePolicyDestination(url: Self.privacyURL, for: .privacyPolicy)
         .subscriptionStorePolicyDestination(url: Self.termsURL, for: .termsOfService)
         .onInAppPurchaseCompletion { _, _ in await pro.refresh() }
+        // The store view resolves text with the storefront's locale; keep it in the app's language.
+        .environment(\.locale, Locale(identifier: Bundle.main.preferredLocalizations.first ?? "en"))
     }
 
-    private func feature(_ symbol: String, _ title: LocalizedStringKey, _ text: LocalizedStringKey) -> some View {
+    /// Takes already-localized text: inside the store view SwiftUI would look keys up in the storefront's language.
+    private func feature(_ symbol: String, _ title: String, _ text: String) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: symbol).font(.title3).foregroundStyle(.tint).frame(width: 28)
             VStack(alignment: .leading, spacing: 2) {

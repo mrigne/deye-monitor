@@ -22,16 +22,16 @@ struct MonitorProvider: TimelineProvider {
 
     private func load() -> DeyeEntry {
         guard let snap = SnapshotFile.read() else {
-            return DeyeEntry(date: .now, summary: nil, error: "No data yet")
+            return DeyeEntry(date: .now, summary: nil, error: String(localized: "No data yet"))
         }
         guard var s = snap.summary else {
-            return DeyeEntry(date: .now, summary: nil, error: snap.error ?? "No data yet")
+            return DeyeEntry(date: .now, summary: nil, error: snap.error ?? String(localized: "No data yet"))
         }
         if let t = snap.readAt { s.ageSeconds = Int(Date().timeIntervalSince(t)) }
         s.pollError = snap.error
         // App not running (or stuck): flag the data as stale.
         if Date().timeIntervalSince(snap.writtenAt) > Double(max(snap.pollInterval, 30) * 4 + 60) {
-            s.pollError = "\(AppInfo.name) is not running"
+            s.pollError = String(localized: "\(AppInfo.name) is not running")
         }
         return DeyeEntry(date: .now, summary: s, error: nil)
     }
@@ -40,7 +40,7 @@ struct MonitorProvider: TimelineProvider {
 struct MonitorWidget: Widget {
     var body: some WidgetConfiguration {
         StaticConfiguration(kind: "DeyeMonitorWidget", provider: MonitorProvider()) { entry in
-            DeyeWidgetView(entry: entry, hint: "Open \(AppInfo.name) in the menu bar and set the inverter IP and logger SN")
+            DeyeWidgetView(entry: entry, hint: String(localized: "Open \(AppInfo.name) in the menu bar and set the inverter IP and logger SN"))
         }
         .configurationDisplayName(AppInfo.name)
         .description("Solar, battery, load and grid read directly from your inverter.")

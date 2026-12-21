@@ -49,11 +49,11 @@ enum DeyeCloud {
 
         var errorDescription: String? {
             switch self {
-            case .api(let msg): return "Deye Cloud: \(msg)"
-            case .badResponse: return "Deye Cloud: unexpected response"
-            case .notConfigured: return "Deye Cloud is not set up"
-            case .noStation: return "No plant found in this Deye Cloud account. Add your logger in the Deye Cloud app first."
-            case .noInverter: return "No inverter found in your Deye Cloud plant"
+            case .api(let msg): return String(localized: "Deye Cloud: \(msg)")
+            case .badResponse: return String(localized: "Deye Cloud: unexpected response")
+            case .notConfigured: return String(localized: "Deye Cloud is not set up")
+            case .noStation: return String(localized: "No plant found in this Deye Cloud account. Add your logger in the Deye Cloud app first.")
+            case .noInverter: return String(localized: "No inverter found in your Deye Cloud plant")
             }
         }
     }

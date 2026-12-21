@@ -139,7 +139,7 @@ final class MonitorStore: ObservableObject {
             return
         }
         guard isConfigured else {
-            lastError = "Set inverter IP and logger serial in Settings"
+            lastError = String(localized: "Set inverter IP and logger serial in Settings")
             writeSnapshot()
             return
         }
@@ -158,7 +158,7 @@ final class MonitorStore: ObservableObject {
         if cloud != nil, !ProAccess.isActive {
             // Subscription ended: keep the login, but don't read the cloud.
             if source == .cloud { summary = nil; registers = [:]; lastRead = nil; source = .local }
-            lastError = localError ?? "Deye Cloud (away from home) needs \(AppInfo.name) Pro"
+            lastError = localError ?? String(localized: "Deye Cloud (away from home) needs \(AppInfo.name) Pro")
         } else if cloud != nil {
             if source == .cloud, summary != nil, Date().timeIntervalSince(lastCloudFetch) < DeyeCloud.minFetchInterval {
                 lastError = nil   // keep the cloud data we have; it can't be newer yet

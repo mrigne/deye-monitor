@@ -16,12 +16,12 @@ enum SolarmanError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .resolve(let m): return "Can't resolve inverter address: \(m)"
-        case .connect(let m): return "Can't connect to logger: \(m)"
-        case .timeout: return "Logger did not answer (timeout)"
-        case .closed: return "Logger closed the connection"
-        case .frame(let m): return "Bad frame from logger: \(m)"
-        case .modbusException(let c): return "Inverter Modbus exception \(c)"
+        case .resolve(let m): return String(localized: "Can't resolve inverter address: \(m)")
+        case .connect(let m): return String(localized: "Can't connect to logger: \(m)")
+        case .timeout: return String(localized: "Logger did not answer (timeout)")
+        case .closed: return String(localized: "Logger closed the connection")
+        case .frame(let m): return String(localized: "Bad frame from logger: \(m)")
+        case .modbusException(let c): return String(localized: "Inverter Modbus exception \(c)")
         }
     }
 }
@@ -87,16 +87,16 @@ final class SolarmanClient {
                         ok = true
                     } else if err == EHOSTUNREACH {
                         // How macOS reports a Local Network privacy block.
-                        lastError = "No route to host — allow \(AppInfo.name) in System Settings → Privacy & Security → Local Network"
+                        lastError = String(localized: "No route to host — allow \(AppInfo.name) in System Settings → Privacy & Security → Local Network")
                     } else {
                         lastError = String(cString: strerror(err))
                     }
                 } else {
-                    lastError = pr == 0 ? "timed out" : String(cString: strerror(errno))
+                    lastError = pr == 0 ? String(localized: "timed out") : String(cString: strerror(errno))
                 }
             } else if !ok {
                 lastError = errno == EHOSTUNREACH
-                    ? "No route to host — allow \(AppInfo.name) in System Settings → Privacy & Security → Local Network"
+                    ? String(localized: "No route to host — allow \(AppInfo.name) in System Settings → Privacy & Security → Local Network")
                     : String(cString: strerror(errno))
             }
 

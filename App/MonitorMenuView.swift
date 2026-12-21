@@ -21,7 +21,7 @@ struct MonitorMenuView: View {
                 today(s)
                 if !store.panelParams.isEmpty { pinnedView }
             } else {
-                Text(store.lastError ?? (store.isReading ? "Reading inverter…" : "Connecting…"))
+                Text(store.lastError ?? (store.isReading ? String(localized: "Reading inverter…") : String(localized: "Connecting…")))
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
@@ -50,7 +50,7 @@ struct MonitorMenuView: View {
                 .font(.headline)
                 .foregroundStyle(online ? .green : .red)
                 if let v = s.gridVoltage, online {
-                    Text(String(format: "%.0f V", v)).foregroundStyle(.secondary)
+                    Text(Fmt.f(String(localized: "%.0f V"), v)).foregroundStyle(.secondary)
                 }
             } else {
                 Label(AppInfo.name, systemImage: "sun.max.fill").font(.headline)
@@ -128,8 +128,8 @@ struct MonitorMenuView: View {
                             Image(systemName: "icloud")
                             Text("Deye Cloud · data \(Fmt.age(store.currentSummary?.ageSeconds))")
                         } else {
-                            Text("Read \(Fmt.age(store.currentSummary?.ageSeconds)) · every \(store.pollSeconds)s"
-                                 + (store.phases.map { " · \($0)-phase" } ?? ""))
+                            Text(verbatim: String(localized: "Read \(Fmt.age(store.currentSummary?.ageSeconds)) · every \(store.pollSeconds)s")
+                                 + (store.phases.map { " · " + String(localized: "\($0)-phase") } ?? ""))
                         }
                     }
                 }
@@ -220,7 +220,7 @@ struct MonitorMenuView: View {
 
     // MARK: Helpers
 
-    private func row(_ symbol: String, _ color: Color, _ title: String, _ value: String) -> some View {
+    private func row(_ symbol: String, _ color: Color, _ title: LocalizedStringKey, _ value: String) -> some View {
         GridRow {
             Image(systemName: symbol).foregroundStyle(color).frame(width: 18)
             Text(title).foregroundStyle(.secondary)
@@ -228,22 +228,22 @@ struct MonitorMenuView: View {
         }
     }
 
-    private func stat(_ title: String, _ v: Double?) -> some View {
+    private func stat(_ title: LocalizedStringKey, _ v: Double?) -> some View {
         VStack(alignment: .leading, spacing: 1) {
             Text(title).font(.caption2).foregroundStyle(.secondary)
-            Text(v.map { String(format: "%.1f", $0) } ?? "—").monospacedDigit()
+            Text(v.map { Fmt.f("%.1f", $0) } ?? "—").monospacedDigit()
         }
     }
 
     private func batteryDetail(_ s: DeyeSummary) -> String {
-        let status = s.batteryStatus ?? ""
-        guard let p = s.batteryPower, abs(p) >= 1 else { return status.isEmpty ? "Idle" : status }
+        let status = Fmt.batteryState(s.batteryStatus) ?? ""
+        guard let p = s.batteryPower, abs(p) >= 1 else { return status.isEmpty ? String(localized: "Idle") : status }
         return "\(status) \(Fmt.power(p))".trimmingCharacters(in: .whitespaces)
     }
 
     private func gridDetail(_ s: DeyeSummary) -> String {
-        if s.gridOnline == false { return "Offline" }
-        guard let p = s.gridPower, abs(p) >= 1 else { return "Idle" }
-        return p > 0 ? "Import \(Fmt.power(p))" : "Export \(Fmt.power(p))"
+        if s.gridOnline == false { return String(localized: "Offline") }
+        guard let p = s.gridPower, abs(p) >= 1 else { return String(localized: "Idle") }
+        return p > 0 ? String(localized: "Import \(Fmt.power(p))") : String(localized: "Export \(Fmt.power(p))")
     }
 }
