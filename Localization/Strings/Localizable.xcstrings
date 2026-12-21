@@ -1948,6 +1948,16 @@
         }
       }
     },
+    "The menu bar and your desktop widgets keep updating away from home.": {
+      "localizations": {
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Рядок меню і віджети на робочому столі оновлюються й поза домом."
+          }
+        }
+      }
+    },
     "The phone must be on the same Wi-Fi as the inverter's data logger. Allow Local Network access when iOS asks.": {
       "localizations": {
         "uk": {

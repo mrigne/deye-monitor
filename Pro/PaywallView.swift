@@ -48,8 +48,7 @@ struct PaywallView: View {
                 VStack(alignment: .leading, spacing: 10) {
                     feature("globe", String(localized: "Your inverter from anywhere"),
                             String(localized: "Solar, battery, load and grid through Deye Cloud when you're away from home."))
-                    feature("rectangle.on.rectangle", String(localized: "Widgets everywhere"),
-                            String(localized: "Home and Lock Screen widgets keep updating off your home Wi‑Fi."))
+                    feature("rectangle.on.rectangle", String(localized: "Widgets everywhere"), Self.widgetsText)
                     feature("powerplug", String(localized: "Outage at a glance"),
                             String(localized: "See whether the grid is on at home and how full the battery is, wherever you are."))
                     feature("heart", String(localized: "Supports development"),
@@ -68,6 +67,12 @@ struct PaywallView: View {
         // The store view resolves text with the storefront's locale; keep it in the app's language.
         .environment(\.locale, Locale(identifier: Bundle.main.preferredLocalizations.first ?? "en"))
     }
+
+    #if os(macOS)
+    private static let widgetsText = String(localized: "The menu bar and your desktop widgets keep updating away from home.")
+    #else
+    private static let widgetsText = String(localized: "Home and Lock Screen widgets keep updating off your home Wi‑Fi.")
+    #endif
 
     /// Takes already-localized text: inside the store view SwiftUI would look keys up in the storefront's language.
     private func feature(_ symbol: String, _ title: String, _ text: String) -> some View {

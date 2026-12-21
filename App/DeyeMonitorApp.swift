@@ -29,8 +29,10 @@ struct DeyeMonitorApp: App {
                 .environmentObject(store)
                 .environmentObject(pro)
                 .formStyle(.grouped)
-                .frame(minWidth: 460, minHeight: 520)
+                // Tall enough for the Pro screen: below this the store's Subscribe/Restore bar covers the plans.
+                .frame(minWidth: 520, idealWidth: 560, minHeight: 820, idealHeight: 840)
         }
-        .windowResizability(.contentSize)
+        .defaultSize(width: 560, height: 840)
+        .windowResizability(.contentMinSize)
     }
 }
